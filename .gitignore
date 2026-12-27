@@ -1,0 +1,9 @@
+# Temporary & backup files
+*.bak
+*.backup
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
